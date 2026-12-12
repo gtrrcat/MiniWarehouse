@@ -1,0 +1,25 @@
+### Получить все товары
+GET http://localhost:5055/api/products
+
+### Получить товар по ID
+GET http://localhost:5055/api/products/2
+
+### Добавить товар
+POST http://localhost:5055/api/products
+Content-Type: application/json
+
+{
+  "name": "Headphones",
+  "price": 4500
+}
+
+### Обновить товар
+PUT http://localhost:5055/api/products/2
+Content-Type: application/json
+
+{
+  "name": "Gaming Mouse",
+  "price": 2500
+}
+### Удалить товар
+DELETE http://localhost:5055/api/products/2
