@@ -4,6 +4,10 @@ GET http://localhost:5055/api/products
 ### Получить товар по ID
 GET http://localhost:5055/api/products/2
 
+### Получить товар по ID
+GET http://localhost:5055/api/products/999
+
+
 ### Добавить товар
 POST http://localhost:5055/api/products
 Content-Type: application/json
@@ -14,7 +18,7 @@ Content-Type: application/json
 }
 
 ### Обновить товар
-PUT http://localhost:5055/api/products/2
+PUT http://localhost:5055/api/products/1
 Content-Type: application/json
 
 {
